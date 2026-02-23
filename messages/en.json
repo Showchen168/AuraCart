@@ -1,0 +1,64 @@
+{
+    "Index": {
+        "title": "Welcome to AuraCart",
+        "description": "Agentic Commerce - Your personalized micro-storefront",
+        "heroTitle": "Shop Smarter with AI",
+        "heroSubtitle": "Tell us what you need, and we'll build a personalized storefront instantly.",
+        "cta": "Try It Now",
+        "searchPlaceholder": "I want to find gear for a beach weekend...",
+        "featured": "Featured Collections",
+        "add": "Add to Cart"
+    },
+    "Theme": {
+        "system": "System",
+        "light": "Light",
+        "dark": "Dark"
+    },
+    "Navigation": {
+        "home": "Home",
+        "useCases": "Use Cases",
+        "status": "Dev Status",
+        "community": "Community"
+    },
+    "UseCases": {
+        "title": "Use Cases",
+        "description": "See how AuraCart transforms shopping",
+        "case1Title": "Weekend Beach Getaway",
+        "case1Desc": "Instantly curate sunscreens, swimwear, and portable speakers based on your destination.",
+        "case2Title": "Remote Work Setup",
+        "case2Desc": "Find the best ergonomic chairs, noise-canceling headphones, and desk organizers with one prompt.",
+        "case3Title": "Mother's Day Gift",
+        "case3Desc": "Struggling for ideas? AuraCart finds top-rated artisan goods and wellness products her.",
+        "case4Title": "Minimalist Apartment refresh",
+        "case4Desc": "Redecorating? Get a cohesive micro-storefront of mid-century modern or scandinavian decor."
+    },
+    "Status": {
+        "title": "Development Status",
+        "description": "Track our PRD milestones",
+        "phase1": "P0 (Must-have): Core Architecture & UI",
+        "p1_1": "Responsive Design (Mobile/Tablet/Desktop)",
+        "p1_2": "System, Dark & Light Themes",
+        "p1_3": "English & Traditional Chinese (i18n)",
+        "phase2": "P0 (Must-have): Agentic Commerce API",
+        "p2_1": "Natural Language Intent Parsing",
+        "p2_2": "LLM Generated Dynamic Product Arrays",
+        "p2_3": "Zero-Click Micro-Storefront Display",
+        "phase3": "P0 (Must-have): Core Pages & Data",
+        "p3_1": "4 Foundation Pages (Home, Scenarios, Status, Community)",
+        "p3_2": "Offline Mock Fallback Mechanism",
+        "p3_3": "High-Quality Local Product Assets",
+        "phase4": "P1 (Should-have): Cart & Interactions",
+        "p4_1": "Product Grid & Categories Display",
+        "p4_2": "Mock Add to Cart & Status Toast",
+        "p4_3": "Mock Checkout Flow (Planned)",
+        "phase5": "P2/P3 (Could/Won't-have): Future Enhancements",
+        "p5_1": "User Auth Simulation (P2)",
+        "p5_2": "Browsing History Tracking (P2)",
+        "p5_3": "Real Payment Gateway (P3 - Out of Scope)"
+    },
+    "Community": {
+        "title": "Community",
+        "description": "Join the revolution of Agentic Commerce",
+        "vision": "We're building the first truly Agentic Commerce platform where AI does the heavy lifting, curating personalized storefronts based on your zero-click intents."
+    }
+}

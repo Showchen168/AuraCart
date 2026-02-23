@@ -1,0 +1,64 @@
+{
+    "Index": {
+        "title": "歡迎來到 AuraCart",
+        "description": "AI 代理購物 - 您的專屬微型店鋪",
+        "heroTitle": "用 AI 聰明購物",
+        "heroSubtitle": "告訴我們您的情境與需求，瞬間為您打造專屬微型店鋪。",
+        "cta": "立即體驗",
+        "searchPlaceholder": "我想找週末去海邊玩的裝備...",
+        "featured": "精選推薦",
+        "add": "加入購物車"
+    },
+    "Theme": {
+        "system": "系統預設",
+        "light": "淺色",
+        "dark": "深色"
+    },
+    "Navigation": {
+        "home": "首頁",
+        "useCases": "應用場景",
+        "status": "開發進度",
+        "community": "社群推廣"
+    },
+    "UseCases": {
+        "title": "應用場景",
+        "description": "看看 AuraCart 如何顛覆您的購物體驗",
+        "case1Title": "週末海灘度假",
+        "case1Desc": "根據您的目的地，瞬間為您挑選防曬乳、泳裝和便攜式音響。",
+        "case2Title": "遠距辦公配置",
+        "case2Desc": "一次指令，找到最優質的人體工學椅、降噪耳機與桌面收納。",
+        "case3Title": "母親節送禮",
+        "case3Desc": "毫無頭緒？AuraCart 能為她找出評價最高的手工藝品與理療產品。",
+        "case4Title": "極簡公寓翻新",
+        "case4Desc": "正在重新裝潢？一鍵獲取具有凝聚力的世紀中期現代主義或北歐風居家選品。"
+    },
+    "Status": {
+        "title": "開發進度",
+        "description": "追蹤我們的 PRD 執行里程碑",
+        "phase1": "P0 (Must-have): 基礎架構與介面",
+        "p1_1": "全局響應式設計 (適配 Mobile/Tablet/Desktop)",
+        "p1_2": "支援系統、深色、淺色主題無縫切換",
+        "p1_3": "中英雙語系切換 (i18n)",
+        "phase2": "P0 (Must-have): AI 代理購物體驗",
+        "p2_1": "自然語言意圖解析輸入",
+        "p2_2": "LLM AI 代理動態生成專屬商品陣列",
+        "p2_3": "零點擊微型店鋪 (Micro-Storefront) 展示",
+        "phase3": "P0 (Must-have): 核心頁面與展示",
+        "p3_1": "四大基礎頁面 (首頁、場景、進度、社群)",
+        "p3_2": "離線 Mock 備用與 Fallback 機制",
+        "p3_3": "高畫質本機靜態商品情境圖庫",
+        "phase4": "P1 (Should-have): 購物車與互動",
+        "p4_1": "商品分類與瀑布流動態展示",
+        "p4_2": "模擬加入購物車與狀態 Toast 提示",
+        "p4_3": "模擬完整結帳流程 (規劃中)",
+        "phase5": "P2/P3 (Could/Won't-have): 進階與未來規劃",
+        "p5_1": "使用者登入狀態模擬 (P2)",
+        "p5_2": "用戶瀏覽歷史紀錄追蹤 (P2)",
+        "p5_3": "真實金流串接 (P3 - MVP 不包含)"
+    },
+    "Community": {
+        "title": "社群推廣",
+        "description": "加入 Agentic Commerce 的革命行列",
+        "vision": "我們正在打造第一個真正的 Agentic Commerce 平台：由 AI 處理繁重搜尋過濾工作，根據您的意圖瞬間為您打造個人化店鋪。"
+    }
+}
